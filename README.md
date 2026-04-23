@@ -22,7 +22,7 @@ pip install pygame
 
 **IMPORTANT :** il faut lancer le jeu via le module Python, sinon les imports relatifs ne fonctionnent pas.
 
-Dans un terminal placé dans la **racine du projet**,:
+Dans un terminal placé dans la **racine du projet**:
 
 ```bash
 python -m src.interface.interface
